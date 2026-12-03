@@ -132,20 +132,20 @@
 ## 📝 Recent Commits
 
 <!-- COMMITS:START -->
-1. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/cba01dc3dae04b0d86982bef07726b1eb57d4005)** - 🤖 Auto-update README [skip ci]
+1. **[Zerodesk](https://github.com/zlfikrimobiliu/Zerodesk/commit/c9a5fca21aed72a579230618af9296ff0e961705)** - feat: redesign Macindows UI/UX, custom app icons, 2-way clipboard, direct disk CRUD & stability fixes
+   `c9a5fca` • 3 Des 2026
+
+2. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/40c94286a3fa1d691960091496d000d8b84c2a23)** - 🤖 Auto-update README [skip ci]
+   `40c9428` • 2 Des 2026
+
+3. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/cba01dc3dae04b0d86982bef07726b1eb57d4005)** - 🤖 Auto-update README [skip ci]
    `cba01dc` • 1 Des 2026
 
-2. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/fb239040f814b705f254a1ffc88c65ae27738ce8)** - 🤖 Auto-update README [skip ci]
+4. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/fb239040f814b705f254a1ffc88c65ae27738ce8)** - 🤖 Auto-update README [skip ci]
    `fb23904` • 30 Nov 2026
 
-3. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/531073315b58221df07dd0162d40475109ddb386)** - 🤖 Auto-update README [skip ci]
-   `5310733` • 30 Nov 2026
-
-4. **[Mobile-Chatbot](https://github.com/zlfikrimobiliu/Mobile-Chatbot/commit/ba4c1192c237c7405d911a26f92660a6d698ee85)** - feat: Easy Rent Bali Expo Cartoon Car Rental Chatbot with 2x MCP integration
+5. **[Mobile-Chatbot](https://github.com/zlfikrimobiliu/Mobile-Chatbot/commit/ba4c1192c237c7405d911a26f92660a6d698ee85)** - feat: Easy Rent Bali Expo Cartoon Car Rental Chatbot with 2x MCP integration
    `ba4c119` • 27 Nov 2026
-
-5. **[Zerodesk](https://github.com/zlfikrimobiliu/Zerodesk/commit/f6769b205530beab5a6f56a86ba9ad0da111e348)** - Initial commit: ZeroDesk desktop console (Tauri + Vue 3)
-   `f6769b2` • 24 Nov 2026
 
 <!-- COMMITS:END -->
 
