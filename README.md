@@ -93,15 +93,7 @@
    ![Forks](https://img.shields.io/github/forks/zlfikrimobiliu/Mobile-Chatbot?style=flat-square)
    ![Updated](https://img.shields.io/github/last-commit/zlfikrimobiliu/Mobile-Chatbot?style=flat-square)
 
-### 2. [Zerodesk](https://github.com/zlfikrimobiliu/Zerodesk)
-   Desktop remote control and device monitoring console built with Tauri, Vue 3, and Rust.
-
-   ![Language](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vue)
-   ![Stars](https://img.shields.io/github/stars/zlfikrimobiliu/Zerodesk?style=flat-square)
-   ![Forks](https://img.shields.io/github/forks/zlfikrimobiliu/Zerodesk?style=flat-square)
-   ![Updated](https://img.shields.io/github/last-commit/zlfikrimobiliu/Zerodesk?style=flat-square)
-
-### 3. [zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu)
+### 2. [zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu)
    No description
 
    ![Language](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript)
@@ -109,7 +101,7 @@
    ![Forks](https://img.shields.io/github/forks/zlfikrimobiliu/zlfikrimobiliu?style=flat-square)
    ![Updated](https://img.shields.io/github/last-commit/zlfikrimobiliu/zlfikrimobiliu?style=flat-square)
 
-### 4. [task-management-platform](https://github.com/zlfikrimobiliu/task-management-platform)
+### 3. [task-management-platform](https://github.com/zlfikrimobiliu/task-management-platform)
    Technical assessment – Laravel + Nuxt task management
 
    ![Language](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php)
@@ -117,7 +109,7 @@
    ![Forks](https://img.shields.io/github/forks/zlfikrimobiliu/task-management-platform?style=flat-square)
    ![Updated](https://img.shields.io/github/last-commit/zlfikrimobiliu/task-management-platform?style=flat-square)
 
-### 5. [Portofolio](https://github.com/zlfikrimobiliu/Portofolio)
+### 4. [Portofolio](https://github.com/zlfikrimobiliu/Portofolio)
    My Portofolio
 
    ![Language](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript)
@@ -132,20 +124,20 @@
 ## 📝 Recent Commits
 
 <!-- COMMITS:START -->
-1. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/fdede3b4138469765cf64a8e001acbefbfa29ff9)** - 🤖 Auto-update README [skip ci]
+1. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/b8b9cc0305b8c2c405b13ca375ce6a36087175df)** - 🤖 Auto-update README [skip ci]
+   `b8b9cc0` • 6 Des 2026
+
+2. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/fdede3b4138469765cf64a8e001acbefbfa29ff9)** - 🤖 Auto-update README [skip ci]
    `fdede3b` • 6 Des 2026
 
-2. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/b4516d8351479020b713457dfd91e519c2cd169d)** - 🤖 Auto-update README [skip ci]
+3. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/b4516d8351479020b713457dfd91e519c2cd169d)** - 🤖 Auto-update README [skip ci]
    `b4516d8` • 6 Des 2026
 
-3. **[zlfikrimobiliu](https://github.com/zlfikrimobiliu/zlfikrimobiliu/commit/4637c54e5cafdbc7577e381ab5e1523cc9d20e6c)** - 🤖 Auto-update README [skip ci]
-   `4637c54` • 5 Des 2026
-
-4. **[Zerodesk](https://github.com/zlfikrimobiliu/Zerodesk/commit/c9a5fca21aed72a579230618af9296ff0e961705)** - feat: redesign Macindows UI/UX, custom app icons, 2-way clipboard, direct disk CRUD & stability fixes
-   `c9a5fca` • 3 Des 2026
-
-5. **[Mobile-Chatbot](https://github.com/zlfikrimobiliu/Mobile-Chatbot/commit/ba4c1192c237c7405d911a26f92660a6d698ee85)** - feat: Easy Rent Bali Expo Cartoon Car Rental Chatbot with 2x MCP integration
+4. **[Mobile-Chatbot](https://github.com/zlfikrimobiliu/Mobile-Chatbot/commit/ba4c1192c237c7405d911a26f92660a6d698ee85)** - feat: Easy Rent Bali Expo Cartoon Car Rental Chatbot with 2x MCP integration
    `ba4c119` • 27 Nov 2026
+
+5. **[task-management-platform](https://github.com/zlfikrimobiliu/task-management-platform/commit/c7823133d06758b69dbabea8c0888528dddd985a)** - feat: task management platform technical assessment
+   `c782313` • 26 Mei 2026
 
 <!-- COMMITS:END -->
 
